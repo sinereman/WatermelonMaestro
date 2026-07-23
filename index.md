@@ -50,7 +50,7 @@ iPhone with a working microphone. No account, no subscription, and no internet c
 
 Questions, bug reports, and feedback are welcome:
 
-**[YOUR-SUPPORT-EMAIL@example.com]**
+**[batikankursat@outlook.com]**
 
 Please include your iPhone model and iOS version when reporting a problem.
 
@@ -103,4 +103,4 @@ If this policy changes, the updated version will be published on this page with 
 
 Questions about privacy can be sent to:
 
-**[YOUR-SUPPORT-EMAIL@example.com]**
+**[batikankursat@outlook.com]**
